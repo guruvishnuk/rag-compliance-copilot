@@ -10,3 +10,6 @@ httpx
 groq
 transformers
 sentence-transformers
+
+rapidocr
+onnxruntime
